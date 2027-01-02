@@ -263,4 +263,4 @@ The same deployment was repeated **three times**, with the same upstreams. Each 
 
 ## 10. Explanatory video
 
-Video: **[link to the video](https://ADD-VIDEO-LINK-HERE)**
+Video: **https://youtu.be/q-oqhU9sXno**
